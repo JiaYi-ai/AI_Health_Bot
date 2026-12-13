@@ -1,0 +1,74 @@
+{
+  "id": "adventure",
+  "title": "Salt lantern",
+  "nodes": [
+    {
+      "id": "N01",
+      "line": "A beacon glows beyond the tidal flats.",
+      "hint": "The ridge avoids the tide.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Climb the ridge",
+          "next": 2
+        },
+        {
+          "id": "C2",
+          "label": "Cross the flats",
+          "next": 1
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "line": "The channel fills behind you.",
+      "hint": "A rope leads uphill.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Follow the rope",
+          "next": 2
+        },
+        {
+          "id": "C2",
+          "label": "Signal a boat",
+          "next": 4
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "line": "The beacon keeper needs a replacement.",
+      "hint": "Staying means a winter alone.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Take the watch",
+          "next": 3
+        },
+        {
+          "id": "C2",
+          "label": "Sail home",
+          "next": 4
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "line": "Your light guides the winter fleet.",
+      "hint": "",
+      "seconds": 0,
+      "choices": []
+    },
+    {
+      "id": "N05",
+      "line": "You return with a map of the shoals.",
+      "hint": "",
+      "seconds": 0,
+      "choices": []
+    }
+  ]
+}

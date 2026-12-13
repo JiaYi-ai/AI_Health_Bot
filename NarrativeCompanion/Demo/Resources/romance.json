@@ -1,0 +1,74 @@
+{
+  "id": "romance",
+  "title": "Last platform",
+  "nodes": [
+    {
+      "id": "N01",
+      "line": "June is leaving on the midnight train.",
+      "hint": "Warmth invites a closer goodbye.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Share your scarf",
+          "next": 1
+        },
+        {
+          "id": "C2",
+          "label": "Carry her bag",
+          "next": 2
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "line": "She asks if you will write.",
+      "hint": "A promise builds closeness.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Promise a letter",
+          "next": 3
+        },
+        {
+          "id": "C2",
+          "label": "Wish her well",
+          "next": 4
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "line": "She offers you her new address.",
+      "hint": "Taking it keeps the connection open.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Keep it",
+          "next": 3
+        },
+        {
+          "id": "C2",
+          "label": "Let go",
+          "next": 4
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "line": "A week later, the first letter arrives.",
+      "hint": "",
+      "seconds": 0,
+      "choices": []
+    },
+    {
+      "id": "N05",
+      "line": "You part as friends beneath the station clock.",
+      "hint": "",
+      "seconds": 0,
+      "choices": []
+    }
+  ]
+}

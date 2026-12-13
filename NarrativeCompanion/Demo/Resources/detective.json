@@ -1,0 +1,169 @@
+{
+  "id": "detective",
+  "title": "The missing reel",
+  "nodes": [
+    {
+      "id": "N01",
+      "line": "The cinema opens in ten minutes. The last reel is gone.",
+      "hint": "Follow a person or a trace.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Find the usher",
+          "next": 1
+        },
+        {
+          "id": "C2",
+          "label": "Check the booth",
+          "next": 2
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "line": "Ada saw a silver case leave the booth.",
+      "hint": "Ada remembers faces.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Interview Ada",
+          "next": 3
+        },
+        {
+          "id": "C2",
+          "label": "Track the case",
+          "next": 4
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "line": "A wet handprint stains the window.",
+      "hint": "Only the cellar flooded.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Go downstairs",
+          "next": 4
+        },
+        {
+          "id": "C2",
+          "label": "Ask Ada",
+          "next": 3
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "line": "Ada says the manager carried the reel downstairs.",
+      "hint": "Key decision · Ada saw the case, not its contents.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Trust the witness",
+          "next": 4
+        },
+        {
+          "id": "C2",
+          "label": "Ask for details",
+          "next": 5
+        },
+        {
+          "id": "C3",
+          "label": "Confront the manager",
+          "next": 7
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "line": "Water rises around two silver cases.",
+      "hint": "The projection copy has a red seal.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Inspect the seals",
+          "next": 6
+        },
+        {
+          "id": "C2",
+          "label": "Call the manager",
+          "next": 7
+        }
+      ]
+    },
+    {
+      "id": "N06",
+      "line": "Ada recalls a red wax stamp.",
+      "hint": "Time is running short.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Search the cellar",
+          "next": 6
+        },
+        {
+          "id": "C2",
+          "label": "Question the manager",
+          "next": 7
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "line": "The shelf begins to fall. Which case do you save?",
+      "hint": "Timed · Inaction ends the screening.",
+      "seconds": 20,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Red seal",
+          "next": 8
+        },
+        {
+          "id": "C2",
+          "label": "Blue seal",
+          "next": 9
+        }
+      ]
+    },
+    {
+      "id": "N08",
+      "line": "The manager admits hiding a damaged print.",
+      "hint": "Key decision · A splice may save the show.",
+      "seconds": 0,
+      "choices": [
+        {
+          "id": "C1",
+          "label": "Repair it together",
+          "next": 8
+        },
+        {
+          "id": "C2",
+          "label": "Cancel tonight",
+          "next": 9
+        }
+      ]
+    },
+    {
+      "id": "N09",
+      "line": "Light returns. The audience cheers through a missing frame.",
+      "hint": "",
+      "seconds": 0,
+      "choices": []
+    },
+    {
+      "id": "N10",
+      "line": "Dark screen. Tomorrow the restoration begins.",
+      "hint": "",
+      "seconds": 0,
+      "choices": []
+    }
+  ]
+}

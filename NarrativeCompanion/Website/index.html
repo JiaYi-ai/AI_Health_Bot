@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narrative Companion · Story atlas</title>
+<link rel="stylesheet" href="style.css">
+<header><b><em>⑂</em> Narrative Companion</b><nav><a href="#home">Home</a><a href="#games">Games</a><a href="#stats">Statistics</a><a href="#downloads">Downloads ↓</a></nav></header>
+<main>
+<section id="home"><div><small>STORY ATLAS &nbsp; / &nbsp; UNITY · 0.1</small><h1>One story.<br><em>Many paths.</em></h1>
+<p>Play a branching story, follow your route and see what others chose at each turn.</p><a class="cta" href="#stats">Explore choices ↗</a></div>
+<svg viewBox="0 0 480 320" role="img" aria-label="Example route through the cinema from N01 to N04">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#40505e"/></pattern></defs>
+<rect width="480" height="320" fill="url(#dots)"/>
+<g fill="none" stroke="#697994" stroke-width="2"><path d="M54 168H110L184 244H240L324 168H380L446 234M324 168H380L446 102M380 168H446"/>
+<path stroke="#bdfa85" stroke-width="4" d="M54 168H110L184 92H248L324 168"/></g>
+<g fill="#a99aff"><circle cx="184" cy="244" r="9"/><circle cx="446" cy="102" r="6"/><circle cx="446" cy="168" r="6"/><circle cx="446" cy="234" r="6"/></g>
+<g fill="#bdfa85"><circle cx="54" cy="168" r="9"/><circle cx="184" cy="92" r="9"/><circle cx="324" cy="168" r="33" opacity=".17"/><path d="M324 148l20 20-20 20-20-20Z"/></g>
+<g fill="white" font-family="monospace" font-size="15"><text x="38" y="140">N01</text><text x="167" y="66">N02</text><text x="167" y="278">N03</text><text x="308" y="229">N04</text></g></svg></section>
+<section id="games"><small>01 / GAMES</small><h2>Story library</h2><div id="library"></div></section>
+<section id="stats"><small>02 / STATISTICS</small><h2>Choice breakdown</h2>
+<label>Story <select id="story"></select></label><label>Node <select id="node"></select></label>
+<label>Source <select id="source"><option>Sample</option><option>Supabase</option></select></label><button id="reload">Reset sample</button>
+<article><div><h3 id="promptText"></h3><p id="statusText" role="status"></p><div id="rows"></div></div><div id="ring"><canvas id="chart" aria-hidden="true"></canvas></div></article>
+<p>Version 1.0 · First recorded choice per anonymous account at each node. Timeouts excluded.</p></section>
+<section id="downloads"><small>03 / DOWNLOADS</small><h2>Try it in Unity</h2>
+<a class="cta" download href="Plugin.zip">Plugin ZIP ↓</a> <a class="cta" download href="Demo.zip">Demo source ZIP ↓</a>
+<p>In Unity 2022.3, add the extracted plugin package.json via Package Manager. Import TMP Essential Resources. Copy Demo into Assets, attach StoryDemo and NarrativeCompanion to one empty object, then press Play.</p></section></main>
+<script src="data.js"></script><script src="app.js"></script>
+<script async src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" onload="draw()"></script></html>
